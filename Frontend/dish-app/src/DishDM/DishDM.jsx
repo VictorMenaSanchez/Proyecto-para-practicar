@@ -59,6 +59,12 @@ const DishDM = (props) => {
                 xhr.open("GET", "http://localhost:8080/apicurso/dishes", true);
                // xhr.open("POST", "http://localhost:8080/apicurso/dishes", true);
                 //xhr.setRequestHeader("Content-type tipoooooo", aplication / json); //Como se llama en mi header las peticiones
+
+            /*
+            Por ejemplo para enviar un body iria dentro del parentesis.
+
+            para ello habría que parsearlo con JSON.parse(xhr.responseText);
+            */
                 xhr.send();
         }, []
     )
